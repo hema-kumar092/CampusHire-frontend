@@ -1,0 +1,232 @@
+<div class="recruiter-page">
+
+  <!-- LEFT SIDE -->
+  <div class="left-section">
+
+    <div class="brand">
+      <div class="logo">C</div>
+      <span>Campus<span>Hire</span></span>
+    </div>
+
+    <div class="left-content">
+
+      <div class="icon-circle">
+        💼
+      </div>
+
+      <h1>
+        Find the Right<br>
+        <span>Talent</span> for Your Team
+      </h1>
+
+      <p>
+        Connect with talented students from our campus
+        and build your future workforce with CampusHire.
+      </p>
+
+      <div class="features">
+
+        <div class="feature">
+          <div class="feature-icon">👨‍🎓</div>
+          <div>
+            <h3>Discover Talent</h3>
+            <p>Find skilled students based on your requirements.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">📋</div>
+          <div>
+            <h3>Manage Applications</h3>
+            <p>Track and manage student applications easily.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">🚀</div>
+          <div>
+            <h3>Build Your Team</h3>
+            <p>Hire the best candidates from our campus.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="left-footer">
+      © 2026 CampusHire. All rights reserved.
+    </div>
+
+  </div>
+
+
+  <!-- RIGHT SIDE -->
+  <div class="right-section">
+
+    <div class="login-card">
+
+      <!-- Mobile Brand -->
+      <div class="mobile-brand">
+        <div class="mobile-logo">C</div>
+        <span>Campus<span>Hire</span></span>
+      </div>
+
+      <div class="login-header">
+
+        <div class="login-icon">
+          💼
+        </div>
+
+        <h2>Recruiter Login</h2>
+
+        <p>
+          Login to manage your campus recruitment
+        </p>
+
+      </div>
+
+
+      <!-- LOGIN FORM -->
+      <form>
+
+        <!-- EMAIL -->
+        <div class="form-group">
+
+          <label for="email">
+            Official Email
+          </label>
+
+          <div class="input-box">
+
+            <span class="input-icon">✉️</span>
+
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your official email"
+              required
+            />
+
+          </div>
+
+        </div>
+
+
+        <!-- PASSWORD -->
+        <div class="form-group">
+
+          <div class="password-label">
+
+            <label for="password">
+              Password
+            </label>
+
+            <a href="#">
+              Forgot Password?
+            </a>
+
+          </div>
+
+          <div class="input-box">
+
+            <span class="input-icon">🔒</span>
+
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+              required
+            />
+
+            <button
+              type="button"
+              class="show-password"
+              onclick="togglePassword()"
+            >
+              👁️
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- REMEMBER ME -->
+        <div class="remember-row">
+
+          <label class="remember">
+
+            <input type="checkbox">
+
+            <span>Remember me</span>
+
+          </label>
+
+        </div>
+
+
+        <!-- LOGIN BUTTON -->
+        <button
+          type="submit"
+          class="login-btn"
+        >
+          Login as Recruiter
+          <span>→</span>
+        </button>
+
+
+        <!-- DIVIDER -->
+        <div class="divider">
+          <span>OR</span>
+        </div>
+
+
+        <!-- REGISTER -->
+        <div class="register-section">
+
+          <p>
+            Don't have a recruiter account?
+          </p>
+
+          <a href="#">
+            Register Your Company
+          </a>
+
+        </div>
+
+      </form>
+
+
+      <!-- SECURITY -->
+      <div class="security">
+
+        <span>🔐</span>
+
+        <p>
+          Your information is securely protected
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<script>
+  function togglePassword() {
+
+    const password =
+      document.getElementById("password");
+
+    if (password.type === "password") {
+      password.type = "text";
+    } else {
+      password.type = "password";
+    }
+
+  }
+</script>

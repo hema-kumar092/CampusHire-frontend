@@ -1,0 +1,367 @@
+<div class="admin-page">
+
+  <!-- ================================
+       LEFT SECTION
+  ================================= -->
+
+  <div class="admin-left">
+
+    <!-- BRAND -->
+    <div class="brand">
+
+      <div class="brand-logo">
+        C
+      </div>
+
+      <div class="brand-name">
+        Campus<span>Hire</span>
+      </div>
+
+    </div>
+
+
+    <!-- LEFT CONTENT -->
+
+    <div class="admin-intro">
+
+      <div class="admin-icon">
+        🛡️
+      </div>
+
+      <h1>
+        Manage Your
+        <span>Campus</span>
+        Placements
+      </h1>
+
+      <p>
+        Manage students, recruiters, job opportunities,
+        applications and placement activities from one
+        powerful dashboard.
+      </p>
+
+
+      <!-- FEATURES -->
+
+      <div class="admin-features">
+
+        <div class="admin-feature">
+
+          <div class="feature-icon">
+            👨‍🎓
+          </div>
+
+          <div class="feature-text">
+
+            <h3>
+              Student Management
+            </h3>
+
+            <p>
+              Manage student profiles and placement eligibility.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="admin-feature">
+
+          <div class="feature-icon">
+            🏢
+          </div>
+
+          <div class="feature-text">
+
+            <h3>
+              Recruiter Management
+            </h3>
+
+            <p>
+              Approve and manage participating companies.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="admin-feature">
+
+          <div class="feature-icon">
+            📊
+          </div>
+
+          <div class="feature-text">
+
+            <h3>
+              Placement Analytics
+            </h3>
+
+            <p>
+              Track placement activities and hiring statistics.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="admin-footer">
+
+      © 2026 CampusHire. All rights reserved.
+
+    </div>
+
+  </div>
+
+
+
+  <!-- ================================
+       RIGHT SECTION
+  ================================= -->
+
+  <div class="admin-right">
+
+    <div class="admin-card">
+
+
+      <!-- MOBILE BRAND -->
+
+      <div class="mobile-brand">
+
+        <div class="mobile-logo">
+          C
+        </div>
+
+        <div>
+          Campus<span>Hire</span>
+        </div>
+
+      </div>
+
+
+
+      <!-- LOGIN HEADER -->
+
+      <div class="admin-header">
+
+        <div class="header-icon">
+          🔐
+        </div>
+
+        <h2>
+          Admin Login
+        </h2>
+
+        <p>
+          Sign in to access the CampusHire administration panel
+        </p>
+
+      </div>
+
+
+
+      <!-- LOGIN FORM -->
+
+      <form>
+
+
+        <!-- ADMIN EMAIL -->
+
+        <div class="form-group">
+
+          <label for="adminEmail">
+            Admin Email
+          </label>
+
+          <div class="input-container">
+
+            <span class="input-icon">
+              ✉️
+            </span>
+
+            <input
+              type="email"
+              id="adminEmail"
+              placeholder="Enter admin email"
+              required
+            />
+
+          </div>
+
+        </div>
+
+
+
+        <!-- PASSWORD -->
+
+        <div class="form-group">
+
+          <div class="password-header">
+
+            <label for="adminPassword">
+              Password
+            </label>
+
+            <a href="#">
+              Forgot Password?
+            </a>
+
+          </div>
+
+
+          <div class="input-container">
+
+            <span class="input-icon">
+              🔒
+            </span>
+
+            <input
+              type="password"
+              id="adminPassword"
+              placeholder="Enter your password"
+              required
+            />
+
+            <button
+              type="button"
+              class="password-toggle"
+              onclick="toggleAdminPassword()"
+            >
+              👁️
+            </button>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- REMEMBER -->
+
+        <div class="remember-container">
+
+          <label class="remember-label">
+
+            <input
+              type="checkbox"
+            />
+
+            <span>
+              Remember me
+            </span>
+
+          </label>
+
+        </div>
+
+
+
+        <!-- LOGIN BUTTON -->
+
+        <button
+          type="submit"
+          class="admin-login-btn"
+        >
+
+          <span>
+            Login to Admin Panel
+          </span>
+
+          <span class="arrow">
+            →
+          </span>
+
+        </button>
+
+
+
+        <!-- SECURITY MESSAGE -->
+
+        <div class="secure-message">
+
+          <div class="secure-icon">
+            🔒
+          </div>
+
+          <div>
+
+            <strong>
+              Secure Admin Access
+            </strong>
+
+            <p>
+              Only authorized college administrators can access this panel.
+            </p>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- DIVIDER -->
+
+        <div class="divider">
+
+          <span>
+            CampusHire Administration
+          </span>
+
+        </div>
+
+
+
+        <!-- BACK TO HOME -->
+
+        <div class="back-home">
+
+          <a href="/">
+            ← Back to CampusHire Home
+          </a>
+
+        </div>
+
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- ================================
+     PASSWORD TOGGLE
+================================= -->
+
+<script>
+
+  function toggleAdminPassword() {
+
+    const password =
+      document.getElementById("adminPassword");
+
+    if (password.type === "password") {
+
+      password.type = "text";
+
+    } else {
+
+      password.type = "password";
+
+    }
+
+  }
+
+</script>

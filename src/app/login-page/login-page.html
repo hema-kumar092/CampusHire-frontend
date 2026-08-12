@@ -1,0 +1,389 @@
+<div class="login-page">
+
+  <!-- =====================================
+       LEFT SIDE
+  ====================================== -->
+
+  <div class="login-left">
+
+    <!-- BRAND -->
+
+    <div class="brand">
+
+      <div class="brand-logo">
+        C
+      </div>
+
+      <div class="brand-name">
+        Campus<span>Hire</span>
+      </div>
+
+    </div>
+
+
+    <!-- HERO CONTENT -->
+
+    <div class="hero-content">
+
+      <div class="hero-icon">
+        🎓
+      </div>
+
+      <h1>
+        Welcome Back to
+        <span>CampusHire</span>
+      </h1>
+
+      <p>
+        One platform for students, recruiters and
+        administrators to manage the complete
+        campus placement journey.
+      </p>
+
+
+      <!-- ROLE INFO -->
+
+      <div class="role-info">
+
+        <div class="role-item">
+
+          <div class="role-icon student">
+            🎓
+          </div>
+
+          <div>
+            <h3>Students</h3>
+            <p>
+              Explore jobs and track your applications.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="role-item">
+
+          <div class="role-icon recruiter">
+            💼
+          </div>
+
+          <div>
+            <h3>Recruiters</h3>
+            <p>
+              Find talented students and hire the best.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="role-item">
+
+          <div class="role-icon admin">
+            🛡️
+          </div>
+
+          <div>
+            <h3>Administrators</h3>
+            <p>
+              Manage the complete placement process.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="left-footer">
+      © 2026 CampusHire. All rights reserved.
+    </div>
+
+  </div>
+
+
+
+  <!-- =====================================
+       RIGHT SIDE
+  ====================================== -->
+
+  <div class="login-right">
+
+    <div class="login-card">
+
+
+      <!-- MOBILE BRAND -->
+
+      <div class="mobile-brand">
+
+        <div class="mobile-logo">
+          C
+        </div>
+
+        <div>
+          Campus<span>Hire</span>
+        </div>
+
+      </div>
+
+
+
+      <!-- HEADER -->
+
+      <div class="login-header">
+
+        <div class="login-icon">
+          🔐
+        </div>
+
+        <h2>
+          Sign in to CampusHire
+        </h2>
+
+        <p>
+          Select your role and login to continue
+        </p>
+
+      </div>
+
+
+
+      <!-- =================================
+           ROLE SELECTION
+      ================================== -->
+
+      <div class="role-section">
+
+        <label class="section-label">
+          Login as
+        </label>
+
+<div class="role-buttons">
+
+  <!-- STUDENT -->
+
+  <button
+    type="button"
+    class="role-button"
+    [class.active]="selectedRole === 'student'"
+    (click)="selectRole('student')"
+  >
+
+    <span class="role-button-icon">
+      🎓
+    </span>
+
+    <span class="role-button-text">
+      <strong>Student</strong>
+      <small>Student Portal</small>
+    </span>
+
+  </button>
+
+
+  <!-- RECRUITER -->
+
+  <button
+    type="button"
+    class="role-button"
+    [class.active]="selectedRole === 'recruiter'"
+    (click)="selectRole('recruiter')"
+  >
+
+    <span class="role-button-icon">
+      💼
+    </span>
+
+    <span class="role-button-text">
+      <strong>Recruiter</strong>
+      <small>Company Portal</small>
+    </span>
+
+  </button>
+
+
+  <!-- ADMIN -->
+
+  <button
+    type="button"
+    class="role-button"
+    [class.active]="selectedRole === 'admin'"
+    (click)="selectRole('admin')"
+  >
+
+    <span class="role-button-icon">
+      🛡️
+    </span>
+
+    <span class="role-button-text">
+      <strong>Admin</strong>
+      <small>Management Portal</small>
+    </span>
+
+  </button>
+
+</div>
+
+
+
+      <!-- =================================
+           LOGIN FORM
+      ================================== -->
+
+      <form>
+
+
+        <!-- EMAIL -->
+
+        <div class="form-group">
+
+          <label for="email">
+            Email Address
+          </label>
+
+          <div class="input-box">
+
+            <span class="input-icon">
+              ✉️
+            </span>
+
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email address"
+              required
+            />
+
+          </div>
+
+        </div>
+
+
+
+        <!-- PASSWORD -->
+
+        <div class="form-group">
+
+          <div class="password-header">
+
+            <label for="password">
+              Password
+            </label>
+
+            <a href="#">
+              Forgot Password?
+            </a>
+
+          </div>
+
+
+          <div class="input-box">
+
+            <span class="input-icon">
+              🔒
+            </span>
+
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+              required
+            />
+
+            <button
+              type="button"
+              class="password-toggle"
+            >
+              👁️
+            </button>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- REMEMBER -->
+
+        <div class="remember-row">
+
+          <label class="remember">
+
+            <input
+              type="checkbox"
+            />
+
+            <span>
+              Remember me
+            </span>
+
+          </label>
+
+        </div>
+
+
+
+        <!-- LOGIN BUTTON -->
+
+        <button
+          type="submit"
+          class="login-button"
+        >
+
+          <span>
+            Login
+          </span>
+
+          <span class="login-arrow">
+            →
+          </span>
+
+        </button>
+
+
+      </form>
+
+
+
+      <!-- =================================
+           REGISTER
+      ================================== -->
+
+      <div class="register-section">
+
+        <p>
+          New to CampusHire?
+        </p>
+
+        <a href="#">
+          Create an account
+        </a>
+
+      </div>
+
+
+
+      <!-- SECURITY -->
+
+      <div class="security-message">
+
+        <span>
+          🔒
+        </span>
+
+        <p>
+          Your login information is securely protected.
+        </p>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</div>
